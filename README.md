@@ -97,4 +97,4 @@ An AI-powered civic reporting platform designed to streamline the classification
 ## 🤝 Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kritika-mishra-84a18728a/)
-- **Email:** [Get in touch](kritikamishra4000@gmail.com)
+- - **Email:** [kritikamishra4000@gmail.com](mailto:kritikamishra4000@gmail.com)
