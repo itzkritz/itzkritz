@@ -8,9 +8,9 @@ My interests are in Machine Learning, LLM-powered applications, backend engineer
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🤖 AI , Machine Learning and Data Science
+###  AI , Machine Learning and Data Science
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -19,7 +19,7 @@ My interests are in Machine Learning, LLM-powered applications, backend engineer
 | [Predictive Maintenance](https://github.com/itzkritz/nasa-cmapss-predictive-maintenance) | A deep learning model using 1D-CNN and BiLSTM architectures to estimate the Remaining Useful Life of aircraft engines. | Python, TensorFlow, CNN, BiLSTM |
 | [Power Demand Forecasting](https://github.com/itzkritz/LSTM_Power_Demand_Forecasting) | An LSTM-based time-series forecasting model for predicting electricity demand. | Python, TensorFlow, LSTM |
 
-### 💻 Data Analytics
+###  Data Analytics
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -27,7 +27,7 @@ My interests are in Machine Learning, LLM-powered applications, backend engineer
 
 ---
 
-## 👥 Collaborative Projects
+##  Collaborative Projects
 
 ### [Investment Management - PRISM ](https://github.com/itzkritz/investment-management)
 
@@ -52,7 +52,7 @@ An AI-powered civic reporting platform designed to streamline the classification
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming Languages:** Python, C++, Java, JavaScript, SQL
 
@@ -68,7 +68,7 @@ An AI-powered civic reporting platform designed to streamline the classification
 
 ---
 
-## 📊 GitHub Overview
+##  GitHub Overview
 
 - **Interests:** Artificial Intelligence, Machine Learning, Data Science, and Software Engineering.
 - **Primary Languages:** Python, C++, Java, JavaScript, and SQL.
@@ -94,7 +94,7 @@ An AI-powered civic reporting platform designed to streamline the classification
 
 
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kritika-mishra-84a18728a/)
 - **Email:** [kritikamishra4000@gmail.com](mailto:kritikamishra4000@gmail.com)
